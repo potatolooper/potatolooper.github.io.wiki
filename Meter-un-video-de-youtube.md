@@ -1,0 +1,1 @@
+En la portada de la comida sale un video en youtbe que es tan facil como al darle a compartir al video la opción de _emportrar_ ahi copiamos el texto y nada mas pegarlo ya nos saldra el video en nuestra pagina.
